@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.atis.romacontrocartagine",
+    "sha256_cert_fingerprints": ["10:F4:CE:77:82:71:CF:A2:66:65:4A:CA:F8:6E:CA:55:C3:8E:BA:4F:46:24:6D:24:70:DD:90:0D:18:16:06:A8"]
+  }
+}]
