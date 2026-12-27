@@ -1,8 +1,17 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "it.atis.romacontrocartagine",
-    "sha256_cert_fingerprints": ["10:F4:CE:77:82:71:CF:A2:66:65:4A:CA:F8:6E:CA:55:C3:8E:BA:4F:46:24:6D:24:70:DD:90:0D:18:16:06:A8"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.atis.romacontrocartagine",
+      "sha256_cert_fingerprints": [
+        "33:4B:6C:53:C5:78:5F:B8:88:74:1F:E6:FD:22:07:C1:C6:55:6F:A9:4F:19:93:DD:09:05:A8:53:F6:F0:45:77",
+        "4D:7B:30:20:08:6D:B6:D4:D2:64:61:B0:C0:EE:32:33:B8:3D:4D:AD:BB:74:F4:DF:34:E5:06:DD:D2:95:9E:C7",
+        "4F:78:E9:D2:68:86:71:20:99:C1:51:16:25:BB:EB:96:76:CC:44:9E:B1:CD:83:3B:D2:73:2A:03:DF:41:F9:03",
+        "10:F4:CE:77:82:71:CF:A2:66:65:4A:CA:F8:6E:CA:55:C3:8E:BA:4F:46:24:6D:24:70:DD:90:0D:18:16:06:A8"
+      ]
+    }
   }
-}]
+]
